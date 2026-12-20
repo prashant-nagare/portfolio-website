@@ -31,7 +31,7 @@ async function renderLatestWriteups() {
 
   const featured = posts.slice(0, 4);
   grid.innerHTML = featured
-    .map((post) => {
+    .map((post, idx) => {
       const href = `post.html?slug=${encodeURIComponent(post.slug)}`;
       const pillCls = severityPillClass(post.severity);
       const tagsHtml = (post.tags || [])
@@ -39,7 +39,7 @@ async function renderLatestWriteups() {
         .map((t) => `<span class="pill">${escapeHtml(t)}</span>`)
         .join("");
 
-      return `<article class="post-card">
+      return `<article class="post-card" style="--stagger-idx: ${idx};">
         <div class="post-card-top">
           <span class="pill ${pillCls}">${escapeHtml(post.category)}</span>
           <span class="post-card-meta">${escapeHtml(formatDate(post.date))} · ${escapeHtml(post.readingTime)} min read</span>

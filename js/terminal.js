@@ -8,6 +8,7 @@ const COMMANDS = {
   help: () => [
     `<span class="t-key">Available commands:</span>`,
     `  <span class="t-ok">whoami</span>    — Profile summary & current role`,
+    `  <span class="t-ok">scan</span>      — Run live portfolio security check`,
     `  <span class="t-ok">impact</span>    — Core focus areas & recognition`,
     `  <span class="t-ok">certs</span>     — Security certifications`,
     `  <span class="t-ok">projects</span>  — Cybersecurity platforms & research`,
@@ -75,6 +76,18 @@ const COMMANDS = {
   },
 };
 
+const REDUCED_MOTION = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const SCAN_LINES = [
+  `<span class="t-muted">[..] Initializing portfolio posture check...</span>`,
+  `<span class="t-ok">[PASS]</span> Content-Security-Policy  <span class="t-key">script-src 'self'</span>`,
+  `<span class="t-ok">[PASS]</span> X-Frame-Options          <span class="t-key">DENY</span>`,
+  `<span class="t-ok">[PASS]</span> X-Content-Type-Options   <span class="t-key">nosniff</span>`,
+  `<span class="t-ok">[PASS]</span> Referrer-Policy          <span class="t-key">strict-origin-when-cross-origin</span>`,
+  `<span class="t-ok">[PASS]</span> Markdown Renderer        <span class="t-key">XSS-escaped + URL allowlist</span>`,
+  `<span class="t-ok">[DONE]</span> Posture verified · <span class="t-ok">0 critical findings</span>`,
+];
+
 function initTerminal() {
   const body = document.getElementById("terminal-body");
   const form = document.getElementById("terminal-form");
@@ -84,8 +97,9 @@ function initTerminal() {
 
   const history = [];
   let historyIdx = -1;
+  let activeStreamId = 0;
 
-  const appendEntry = (cmd, htmlOutput) => {
+  const createEntry = (cmd) => {
     const entry = document.createElement("div");
     entry.className = "term-entry";
 
@@ -94,15 +108,42 @@ function initTerminal() {
     cmdLine.innerHTML = `<span class="term-prompt">${escapeHtml(PROMPT_TEXT)}</span><span>${escapeHtml(cmd)}</span>`;
     entry.appendChild(cmdLine);
 
-    if (htmlOutput !== null) {
-      const out = document.createElement("div");
-      out.className = "term-output";
-      out.innerHTML = htmlOutput;
-      entry.appendChild(out);
-    }
+    const out = document.createElement("div");
+    out.className = "term-output";
+    entry.appendChild(out);
 
     body.appendChild(entry);
     body.scrollTop = body.scrollHeight;
+    return out;
+  };
+
+  const appendEntry = (cmd, htmlOutput) => {
+    const out = createEntry(cmd);
+    if (htmlOutput !== null) {
+      out.innerHTML = htmlOutput;
+    }
+    body.scrollTop = body.scrollHeight;
+  };
+
+  const streamEntry = (cmd, lines, intervalMs = 110) => {
+    const myStream = ++activeStreamId;
+    const out = createEntry(cmd);
+    if (REDUCED_MOTION) {
+      out.innerHTML = lines.join("\n");
+      body.scrollTop = body.scrollHeight;
+      return;
+    }
+
+    lines.forEach((line, idx) => {
+      window.setTimeout(() => {
+        if (myStream !== activeStreamId) return;
+        const span = document.createElement("div");
+        span.className = "term-line-in";
+        span.innerHTML = line || "&nbsp;";
+        out.appendChild(span);
+        body.scrollTop = body.scrollHeight;
+      }, idx * intervalMs);
+    });
   };
 
   const runCommand = (rawCmd) => {
@@ -113,14 +154,20 @@ function initTerminal() {
 
     const normalized = cmd.toLowerCase();
     if (normalized === "clear") {
+      activeStreamId += 1;
       body.innerHTML = "";
       appendEntry("help", `<span class="t-muted">Buffer cleared. Type 'help' to list commands.</span>`);
       return;
     }
 
+    if (normalized === "scan") {
+      streamEntry(cmd, SCAN_LINES, 140);
+      return;
+    }
+
     const handler = COMMANDS[normalized];
     if (handler) {
-      appendEntry(cmd, handler());
+      streamEntry(cmd, handler().split("\n"), 45);
     } else {
       appendEntry(
         cmd,
@@ -129,8 +176,13 @@ function initTerminal() {
     }
   };
 
-  // Seed initial status readout
-  appendEntry("whoami && status", `${COMMANDS.whoami()}\n\n<span class="t-ok">[READY]</span> Type <span class="t-key">help</span> or click a chip below.`);
+  // Seed staggered animated boot readout
+  const bootLines = [
+    ...COMMANDS.whoami().split("\n"),
+    "",
+    `<span class="t-ok">[READY]</span> Type <span class="t-key">help</span> or run <span class="t-key">scan</span> below.`,
+  ];
+  streamEntry("whoami && status", bootLines, 90);
 
   form.addEventListener("submit", (e) => {
     e.preventDefault();

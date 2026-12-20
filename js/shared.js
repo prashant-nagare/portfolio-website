@@ -178,6 +178,13 @@ function initReveals() {
     return;
   }
 
+  // Assign stagger indices inside .reveal-stagger containers
+  document.querySelectorAll(".reveal-stagger").forEach((container) => {
+    Array.from(container.children).forEach((child, idx) => {
+      child.style.setProperty("--stagger-idx", String(idx));
+    });
+  });
+
   const observer = new IntersectionObserver(
     (entries) => {
       for (const entry of entries) {

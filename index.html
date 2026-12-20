@@ -21,6 +21,8 @@
   <link rel="stylesheet" href="css/main.css" />
 </head>
 <body>
+  <canvas class="cyber-bg" id="cyber-bg" aria-hidden="true"></canvas>
+  <div class="site-progress" id="site-progress" aria-hidden="true"></div>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <header class="site-header">
@@ -83,6 +85,15 @@
     </ul>
   </nav>
 
+  <div class="sec-hud-bar" aria-label="Security posture overview">
+    <div class="container sec-hud-inner">
+      <span class="hud-item"><span class="hud-dot" aria-hidden="true"></span>POSTURE: <span class="hud-val">HARDENED</span></span>
+      <span class="hud-item"><span class="hud-dot cyan" aria-hidden="true"></span>CSP: <span class="hud-val">STRICT</span></span>
+      <span class="hud-item">FOCUS: <span class="hud-val">PENTESTING · BUG BOUNTY · APPSEC</span></span>
+      <span class="hud-item">CERTS: <span class="hud-val">CEH · CAP · AZ-500</span></span>
+    </div>
+  </div>
+
   <main id="main-content">
     <!-- Hero Section -->
     <section class="hero" id="hero">
@@ -109,10 +120,15 @@
                 <span class="status-dot" aria-hidden="true"></span>
                 <span>ONLINE // PUNE, IN</span>
               </div>
-              <h1 class="hero-title">Prashant Nagare</h1>
+              <h1 class="hero-title" data-scramble>Prashant Nagare</h1>
             </div>
           </div>
           <p class="hero-role">Cybersecurity Engineer · Penetration Tester · Bug Bounty Hunter</p>
+          <div class="role-ticker" aria-label="Active specializations">
+            <span class="ticker-prefix" aria-hidden="true">&gt;</span>
+            <span id="role-ticker-text">Web &amp; API Penetration Testing</span>
+            <span class="ticker-cursor" aria-hidden="true"></span>
+          </div>
           <p class="hero-summary">
             Cybersecurity professional with <strong>5+ years</strong> of experience spanning penetration testing,
             bug bounty research, application security, and enterprise vulnerability management using
@@ -171,6 +187,7 @@
           </form>
           <div class="terminal-chips" aria-label="Quick terminal commands">
             <button type="button" class="term-chip" data-term-cmd="whoami">whoami</button>
+            <button type="button" class="term-chip" data-term-cmd="scan">scan</button>
             <button type="button" class="term-chip" data-term-cmd="impact">impact</button>
             <button type="button" class="term-chip" data-term-cmd="certs">certs</button>
             <button type="button" class="term-chip" data-term-cmd="projects">projects</button>
@@ -183,7 +200,7 @@
 
     <!-- Impact Telemetry Strip -->
     <section class="telemetry-section" aria-label="Core cybersecurity focus areas">
-      <div class="container telemetry-grid reveal">
+      <div class="container telemetry-grid reveal reveal-stagger">
         <div class="stat-card">
           <div class="stat-label">Offensive Focus</div>
           <div class="stat-value">Pentesting <span class="accent">&amp; Bounty</span></div>
@@ -221,6 +238,7 @@
         <div class="about-grid">
           <figure class="profile-portrait-card">
             <div class="profile-portrait-frame">
+              <div class="portrait-scanline" aria-hidden="true"></div>
               <picture>
                 <source srcset="assets/prashant-profile.webp" type="image/webp" />
                 <img
@@ -371,7 +389,7 @@
           </div>
         </div>
 
-        <div class="projects-flagship">
+        <div class="projects-flagship reveal reveal-stagger">
           <article class="project-card is-flagship" data-project-category="platforms">
             <div class="project-meta-row">
               <span class="pill pill-emerald">Flagship · Idea Owner &amp; Lead</span>
@@ -426,7 +444,7 @@
           </article>
         </div>
 
-        <div class="projects-secondary">
+        <div class="projects-secondary reveal reveal-stagger">
           <article class="project-card" data-project-category="automation">
             <div class="project-meta-row">
               <span class="pill pill-cyan">Offensive Research</span>
@@ -483,7 +501,7 @@
           </div>
         </div>
 
-        <div class="skills-grid">
+        <div class="skills-grid reveal reveal-stagger">
           <div class="skill-card">
             <div class="skill-card-head">
               <div class="skill-icon cyan" aria-hidden="true">
@@ -581,7 +599,7 @@
           </div>
         </div>
 
-        <div class="certs-grid">
+        <div class="certs-grid reveal reveal-stagger">
           <div class="cert-card">
             <span class="cert-code">CEH</span>
             <h3>Certified Ethical Hacker</h3>
@@ -630,7 +648,7 @@
           <a class="btn btn-secondary" href="blog.html">View All Writeups &rarr;</a>
         </div>
 
-        <div class="posts-grid" id="latest-writeups">
+        <div class="posts-grid reveal reveal-stagger" id="latest-writeups">
           <div class="empty-state" style="grid-column: 1 / -1;">
             <h3>Loading writeups…</h3>
             <p>Fetching latest articles from <code>posts/index.json</code>.</p>
@@ -766,6 +784,7 @@
   </dialog>
 
   <script type="module" src="js/shared.js"></script>
+  <script type="module" src="js/cyber-fx.js"></script>
   <script type="module" src="js/terminal.js"></script>
   <script type="module" src="js/portfolio.js"></script>
 </body>
