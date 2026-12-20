@@ -5,9 +5,9 @@ A fast, zero-build cybersecurity portfolio website and Markdown-powered technica
 ## Features
 
 - **Tactical Obsidian & Signal Emerald theme** with a persisted light/dark mode toggle (`js/theme-init.js` prevents flash on load).
-- **Interactive terminal** (`reaperg0d@sec-ops:~$`) with quick-command chips (`whoami`, `impact`, `certs`, `projects`, `skills`, `writeups`, `contact`, `theme`, `clear`) and arrow-key history.
+- **Interactive terminal** (`prashant@sec-ops:~$`) with quick-command chips (`whoami`, `impact`, `certs`, `projects`, `skills`, `writeups`, `contact`, `theme`, `clear`) and arrow-key history.
 - **Command Palette (`⌘K` / `Ctrl+K` / `/`)** built with the native `<dialog>` element to jump between sections, search blog writeups, or run quick actions.
-- **Filterable Projects showcase** highlighting enterprise platforms (`VM-Flow`, `Centralized Vulnerability Rescan & Validation Portal`) and open-source GitHub repositories.
+- **Filterable Projects showcase** highlighting enterprise security platforms (`VM-Flow`, `Centralized Vulnerability Rescan & Validation Portal`), offensive research (`SecurityWiki`), and client-recognized automation (`Security Automation & Telemetry Suite`).
 - **Markdown Security Blog** (`blog.html` + `post.html`) with live search, category/tag filters synced to URL parameters, reading progress bar, sticky TOC, syntax-highlighted code blocks with Copy buttons, callouts, and pipe tables.
 - **Strict Security Headers** in `netlify.toml` (`script-src 'self'`, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`).
 - **Netlify Forms Ready** contact form (`data-netlify="true"` with honeypot spam field).

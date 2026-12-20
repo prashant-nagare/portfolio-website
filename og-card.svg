@@ -16,7 +16,7 @@
   <circle cx="116" cy="116" r="7" fill="#10b981"/>
   <text x="136" y="122" fill="#10b981" font-family="monospace" font-size="22" font-weight="600">pn://sec-ops · ONLINE // PUNE, IN</text>
   <text x="108" y="275" fill="#e2e8f0" font-family="sans-serif" font-size="78" font-weight="700">Prashant Nagare</text>
-  <text x="108" y="340" fill="#94a3b8" font-family="sans-serif" font-size="32" font-weight="400">Enterprise Vulnerability Management Engineer &amp; Ethical Hacker</text>
+  <text x="108" y="340" fill="#94a3b8" font-family="sans-serif" font-size="30" font-weight="400">Cybersecurity Engineer · Penetration Tester · Bug Bounty Hunter</text>
   <g transform="translate(108, 410)">
     <rect width="136" height="48" rx="10" fill="#10b981" fill-opacity="0.14" stroke="#10b981" stroke-opacity="0.5"/>
     <text x="68" y="31" text-anchor="middle" fill="#34d399" font-family="monospace" font-size="20" font-weight="700">CEH</text>
@@ -24,8 +24,8 @@
     <text x="224" y="31" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="20" font-weight="700">CAP</text>
     <rect x="312" width="166" height="48" rx="10" fill="#f59e0b" fill-opacity="0.12" stroke="#f59e0b" stroke-opacity="0.45"/>
     <text x="395" y="31" text-anchor="middle" fill="#fcd34d" font-family="monospace" font-size="20" font-weight="700">AZ-500</text>
-    <rect x="498" width="246" height="48" rx="10" fill="#111a2b" stroke="#334155"/>
-    <text x="621" y="31" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="20">Qualys · Nessus</text>
+    <rect x="498" width="290" height="48" rx="10" fill="#111a2b" stroke="#334155"/>
+    <text x="643" y="31" text-anchor="middle" fill="#cbd5e1" font-family="monospace" font-size="20">AppSec · Pentesting</text>
   </g>
   <text x="108" y="520" fill="#64748b" font-family="monospace" font-size="22">github.com/prashant-nagare  ·  prashantnagare.com</text>
 </svg>

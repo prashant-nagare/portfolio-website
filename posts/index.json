@@ -1,7 +1,7 @@
 [
   {
     "slug": "reducing-critical-vuln-backlog-risk-based-vm",
-    "title": "Cutting Critical Vulnerability Backlogs from 38% to Under 8%: A Risk-Based Playbook",
+    "title": "Risk-Based Vulnerability Prioritization: Moving Beyond Raw CVSS Scores",
     "date": "2026-11-18",
     "category": "Vulnerability Management",
     "tags": [
@@ -12,14 +12,14 @@
       "SLA Governance"
     ],
     "severity": "HIGH",
-    "summary": "How moving from raw CVSS severity queues to asset-aware, exploit-driven prioritization cleared stale critical debt across ~3,300 enterprise assets.",
+    "summary": "How moving from raw CVSS severity queues to asset-aware, exploit-driven prioritization accelerates enterprise remediation and reduces critical backlog debt.",
     "featured": true,
     "readingTime": 3,
     "file": "posts/reducing-critical-vuln-backlog-risk-based-vm.md"
   },
   {
     "slug": "automating-qualys-vmdr-rescan-workflows",
-    "title": "Killing Email-Driven Rescans: Automating Qualys VMDR Validation with Python APIs",
+    "title": "Eliminating Manual Rescans: Automating Qualys VMDR Validation with Python APIs",
     "date": "2026-10-29",
     "category": "Security Automation",
     "tags": [
@@ -34,6 +34,24 @@
     "featured": true,
     "readingTime": 3,
     "file": "posts/automating-qualys-vmdr-rescan-workflows.md"
+  },
+  {
+    "slug": "api-bola-idor-bug-bounty-methodology",
+    "title": "Hunting BOLA & Broken Access Control in Modern Web APIs: A Practical Methodology",
+    "date": "2026-10-12",
+    "category": "Penetration Testing",
+    "tags": [
+      "Bug Bounty",
+      "Pentesting",
+      "API Security",
+      "OWASP",
+      "BOLA"
+    ],
+    "severity": "HIGH",
+    "summary": "A repeatable manual testing workflow for identifying Broken Object Level Authorization (IDOR/BOLA) across REST and GraphQL APIs during penetration tests and bug bounty assessments.",
+    "featured": true,
+    "readingTime": 3,
+    "file": "posts/api-bola-idor-bug-bounty-methodology.md"
   },
   {
     "slug": "pci-asv-external-scanning-field-notes",
@@ -52,23 +70,5 @@
     "featured": true,
     "readingTime": 3,
     "file": "posts/pci-asv-external-scanning-field-notes.md"
-  },
-  {
-    "slug": "ctf-bug-bounty-methodology-template",
-    "title": "Writeup Template: Vulnerability Research & Bug Bounty Disclosure Format",
-    "date": "2026-08-05",
-    "category": "Writeup Template",
-    "tags": [
-      "Bug Bounty",
-      "Pentesting",
-      "AppSec",
-      "Template",
-      "Methodology"
-    ],
-    "severity": "INFO",
-    "summary": "A clean, reusable Markdown structure for publishing future CTF walkthroughs, AppSec labs, and responsibly disclosed bug bounty writeups.",
-    "featured": true,
-    "readingTime": 2,
-    "file": "posts/ctf-bug-bounty-methodology-template.md"
   }
 ]

@@ -1,5 +1,5 @@
 ---
-title: Killing Email-Driven Rescans: Automating Qualys VMDR Validation with Python APIs
+title: Eliminating Manual Rescans: Automating Qualys VMDR Validation with Python APIs
 date: 2026-10-29
 category: Security Automation
 tags: [Qualys API, Python, Automation, VMDR, Validation]

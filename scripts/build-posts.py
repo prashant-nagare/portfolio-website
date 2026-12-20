@@ -88,7 +88,7 @@ def build_rss(posts: list[dict]) -> str:
   <channel>
     <title>Prashant Nagare — Security Writeups</title>
     <link>{SITE_URL}/blog.html</link>
-    <description>Vulnerability Management, Security Automation, AppSec, and Ethical Hacking notes by Prashant Nagare.</description>
+    <description>Penetration Testing, Bug Bounty Hunting, AppSec, Vulnerability Management, and Security Automation notes by Prashant Nagare.</description>
     <language>en-us</language>
     <lastBuildDate>{last_build}</lastBuildDate>
     <atom:link href="{SITE_URL}/feed.xml" rel="self" type="application/rss+xml"/>

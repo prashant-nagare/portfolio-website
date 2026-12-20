@@ -1,16 +1,16 @@
 ---
-title: Cutting Critical Vulnerability Backlogs from 38% to Under 8%: A Risk-Based Playbook
+title: Risk-Based Vulnerability Prioritization: Moving Beyond Raw CVSS Scores
 date: 2026-11-18
 category: Vulnerability Management
 tags: [VMDR, CVSS, EPSS, CISA KEV, SLA Governance]
 severity: HIGH
-summary: How moving from raw CVSS severity queues to asset-aware, exploit-driven prioritization cleared stale critical debt across ~3,300 enterprise assets.
+summary: How moving from raw CVSS severity queues to asset-aware, exploit-driven prioritization accelerates enterprise remediation and reduces critical backlog debt.
 featured: true
 ---
 
 Raw scanner exports lie by omission. When you drop ten thousand findings sorted purely by CVSS base score onto infrastructure teams, two predictable things happen: genuine exploit paths wait behind theoretical bugs, and remediation owners tune out the noise.
 
-Across an enterprise fleet of roughly **3,300 assets** monitored with **Qualys VMDR**, **Cloud Agents**, and **Tenable Nessus**, shifting to a structured, risk-based remediation strategy brought our critical vulnerability backlog down from **approximately 38% to below 8%**. This writeup documents the exact prioritization framework, SLA mechanics, and operational habits that made the drop stick.
+Across large-scale enterprise environments monitored with **Qualys VMDR**, **Cloud Agents**, and **Tenable Nessus**, shifting from flat severity queues to a structured, risk-based remediation strategy substantially reduces critical vulnerability debt and improves SLA adherence. This playbook documents the prioritization framework, SLA mechanics, and operational habits that make remediation stick.
 
 ## Why Pure CVSS Fails at Scale
 
@@ -80,4 +80,4 @@ def sla_days(priority: str) -> int:
 
 ## Key Takeaway
 
-You do not clear a 38% critical backlog by sending louder reminder emails. You clear it by making every finding **accurate**, **owned**, **prioritized by real-world exploit risk**, and **effortless to verify once patched**.
+You do not clear a persistent critical backlog by sending louder reminder emails. You clear it by making every finding **accurate**, **owned**, **prioritized by real-world exploit risk**, and **effortless to verify once patched**.
