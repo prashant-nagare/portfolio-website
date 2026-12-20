@@ -14,8 +14,11 @@ function initCyberCanvas() {
   let dpr = 1;
   let nodes = [];
   let pulses = [];
+  let trail = [];
+  let pings = [];
   let rafId = 0;
   let lastFrame = 0;
+  let lastTrailSpawn = 0;
   const pointer = { x: -9999, y: -9999, active: false };
 
   const getPalette = () => {
@@ -164,12 +167,52 @@ function initCyberCanvas() {
       ctx.fillStyle = `rgba(${rgb}, ${pal.nodeAlpha})`;
       ctx.fill();
     }
+
+    // Cursor telemetry trail particles
+    if (!isStatic) {
+      const nowMs = performance.now();
+      for (let i = trail.length - 1; i >= 0; i -= 1) {
+        const pt = trail[i];
+        const age = nowMs - pt.born;
+        if (age >= pt.life) {
+          trail.splice(i, 1);
+          continue;
+        }
+        const ratio = 1 - age / pt.life;
+        pt.x += pt.vx;
+        pt.y += pt.vy;
+        const rgb = pt.alt ? pal.nodeAlt : pal.node;
+        ctx.beginPath();
+        ctx.arc(pt.x, pt.y, pt.r * ratio + 0.4, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${rgb}, ${(ratio * pal.pulseAlpha * 0.72).toFixed(3)})`;
+        ctx.fill();
+      }
+
+      // Click sonar ping rings
+      for (let i = pings.length - 1; i >= 0; i -= 1) {
+        const pg = pings[i];
+        const age = nowMs - pg.born;
+        if (age >= pg.life) {
+          pings.splice(i, 1);
+          continue;
+        }
+        const progress = age / pg.life;
+        const radius = 8 + progress * 58;
+        const alpha = (1 - progress) * pal.pulseAlpha * 0.65;
+        ctx.beginPath();
+        ctx.arc(pg.x, pg.y, radius, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(${pal.node}, ${alpha.toFixed(3)})`;
+        ctx.lineWidth = 1.4;
+        ctx.stroke();
+      }
+    }
   };
 
   const loop = (now) => {
     rafId = window.requestAnimationFrame(loop);
     if (document.hidden) return;
-    if (now - lastFrame < 30) return; // gentle ~33fps cap for low CPU usage
+    const minInterval = pointer.active || trail.length || pings.length ? 16 : 30;
+    if (now - lastFrame < minInterval) return;
     lastFrame = now;
     drawFrame(false);
   };
@@ -182,6 +225,30 @@ function initCyberCanvas() {
       pointer.x = e.clientX;
       pointer.y = e.clientY;
       pointer.active = true;
+      const nowMs = performance.now();
+      if (!REDUCED_MOTION && nowMs - lastTrailSpawn > 18) {
+        lastTrailSpawn = nowMs;
+        if (trail.length >= 28) trail.shift();
+        trail.push({
+          x: e.clientX + (Math.random() - 0.5) * 4,
+          y: e.clientY + (Math.random() - 0.5) * 4,
+          vx: (Math.random() - 0.5) * 0.45,
+          vy: (Math.random() - 0.5) * 0.45,
+          r: Math.random() * 1.6 + 1.1,
+          born: nowMs,
+          life: 440,
+          alt: Math.random() < 0.38,
+        });
+      }
+    },
+    { passive: true }
+  );
+  window.addEventListener(
+    "pointerdown",
+    (e) => {
+      if (REDUCED_MOTION || e.pointerType !== "mouse") return;
+      if (pings.length >= 6) pings.shift();
+      pings.push({ x: e.clientX, y: e.clientY, born: performance.now(), life: 560 });
     },
     { passive: true }
   );
@@ -349,8 +416,107 @@ function initSiteProgress() {
   update();
 }
 
+function initCursorFollower() {
+  if (REDUCED_MOTION) return;
+  if (!window.matchMedia("(hover: hover) and (pointer: fine)").matches) return;
+
+  const aura = document.createElement("div");
+  aura.id = "cursor-aura";
+  aura.className = "cursor-aura";
+  aura.setAttribute("aria-hidden", "true");
+
+  const reticle = document.createElement("div");
+  reticle.id = "cursor-reticle";
+  reticle.className = "cursor-reticle";
+  reticle.setAttribute("aria-hidden", "true");
+
+  document.body.append(aura, reticle);
+
+  let targetX = -999;
+  let targetY = -999;
+  let auraX = -999;
+  let auraY = -999;
+  let retX = -999;
+  let retY = -999;
+  let visible = false;
+  let rafId = 0;
+
+  const interactiveSelector = 'a, button, input, textarea, select, [role="button"], .term-chip';
+
+  const render = () => {
+    auraX += (targetX - auraX) * 0.13;
+    auraY += (targetY - auraY) * 0.13;
+    retX += (targetX - retX) * 0.24;
+    retY += (targetY - retY) * 0.24;
+
+    aura.style.transform = `translate3d(${auraX.toFixed(1)}px, ${auraY.toFixed(1)}px, 0) translate(-50%, -50%)`;
+    reticle.style.setProperty("--rx", `${retX.toFixed(1)}px`);
+    reticle.style.setProperty("--ry", `${retY.toFixed(1)}px`);
+
+    if (visible && !document.hidden) {
+      rafId = window.requestAnimationFrame(render);
+    } else {
+      rafId = 0;
+    }
+  };
+
+  const ensureLoop = () => {
+    if (!rafId && visible && !document.hidden) {
+      rafId = window.requestAnimationFrame(render);
+    }
+  };
+
+  const setVisible = (state) => {
+    visible = state;
+    aura.classList.toggle("is-visible", state);
+    reticle.classList.toggle("is-visible", state);
+    if (state) ensureLoop();
+  };
+
+  window.addEventListener(
+    "pointermove",
+    (e) => {
+      if (e.pointerType !== "mouse") return;
+      targetX = e.clientX;
+      targetY = e.clientY;
+      if (!visible) {
+        auraX = targetX;
+        auraY = targetY;
+        retX = targetX;
+        retY = targetY;
+        setVisible(true);
+      }
+      const overInteractive = Boolean(e.target?.closest?.(interactiveSelector));
+      reticle.classList.toggle("is-hovering", overInteractive);
+      ensureLoop();
+    },
+    { passive: true }
+  );
+
+  window.addEventListener(
+    "pointerdown",
+    (e) => {
+      if (e.pointerType !== "mouse") return;
+      reticle.classList.add("is-down");
+    },
+    { passive: true }
+  );
+
+  window.addEventListener(
+    "pointerup",
+    () => {
+      reticle.classList.remove("is-down");
+    },
+    { passive: true }
+  );
+
+  document.addEventListener("pointerleave", () => setVisible(false));
+  window.addEventListener("blur", () => setVisible(false));
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   initCyberCanvas();
+  initCursorFollower();
   initScrambles();
   initRoleTicker();
   initCardSpotlights();
