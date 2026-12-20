@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Writeup Reader — Prashant Nagare</title>
+  <meta name="description" content="Technical cybersecurity writeup by Prashant Nagare." />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="Prashant Nagare — Security Writeups" href="feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/blog.css" />
+</head>
+<body>
+  <a class="skip-link" href="#article-content">Skip to article</a>
+  <div class="reading-progress" id="reading-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html" aria-label="Prashant Nagare Home">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span><span class="brand-prefix">pn://</span><span class="brand-name">prashant</span></span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#projects">Projects</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#certifications">Certs</a></li>
+          <li><a href="blog.html" aria-current="page">Writeups</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open command palette">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="cmd-trigger-label">Search</span>
+          <span class="kbd">⌘K</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#projects">Projects</a></li>
+      <li><a href="blog.html" aria-current="page">Writeups</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header class="article-header" id="article-header">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <a href="blog.html">Writeups</a>
+          <span aria-hidden="true">/</span>
+          <span>Article</span>
+        </div>
+
+        <div>
+          <span class="pill pill-emerald" id="article-category">Loading…</span>
+        </div>
+        <h1 class="article-title" id="article-title">Loading writeup…</h1>
+        <p class="article-summary" id="article-summary"></p>
+
+        <div class="article-meta-bar">
+          <div class="article-meta-items">
+            <span id="article-date"></span>
+            <span aria-hidden="true">·</span>
+            <span id="article-reading-time"></span>
+            <span aria-hidden="true">·</span>
+            <span id="article-severity"></span>
+          </div>
+          <button type="button" class="btn btn-secondary btn-sm" id="share-post-btn">Copy Link</button>
+        </div>
+
+        <div class="tag-row" id="article-tags" style="margin-top: 16px;"></div>
+      </div>
+    </header>
+
+    <div class="container article-layout" id="article-layout">
+      <div>
+        <article class="prose" id="article-content">
+          <p>Fetching article content…</p>
+        </article>
+        <nav class="post-nav" id="post-nav" aria-label="More writeups"></nav>
+      </div>
+
+      <aside class="toc-sidebar" id="toc-sidebar" aria-label="Table of contents" hidden>
+        <h2 class="toc-title">On this page</h2>
+        <ul class="toc-list" id="toc-list"></ul>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; <span data-year>2026</span> Prashant Nagare · Security Writeups.</p>
+      <div class="footer-links">
+        <a href="blog.html">All Writeups</a>
+        <a href="index.html">Portfolio</a>
+        <a href="feed.xml">RSS Feed</a>
+      </div>
+    </div>
+  </footer>
+
+  <dialog class="cmd-dialog" id="cmd-palette" aria-label="Command palette">
+    <div class="cmd-header">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+      <label class="sr-only" for="cmd-input">Search sections, writeups, and quick actions</label>
+      <input id="cmd-input" class="cmd-input" type="text" placeholder="Jump to section, writeup, or action…" autocomplete="off" />
+      <span class="kbd">ESC</span>
+    </div>
+    <div class="cmd-list" id="cmd-list" role="listbox" aria-label="Command results"></div>
+    <div class="cmd-footer">
+      <span>↑↓ navigate · ↵ select</span>
+      <span>pn://palette</span>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/shared.js"></script>
+  <script type="module" src="js/post.js"></script>
+</body>
+</html>

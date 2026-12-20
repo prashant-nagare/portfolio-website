@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Prashant Nagare — Security Writeups</title>
+    <link>https://prashantnagare.com/blog.html</link>
+    <description>Vulnerability Management, Security Automation, AppSec, and Ethical Hacking notes by Prashant Nagare.</description>
+    <language>en-us</language>
+    <lastBuildDate>Sun, 20 Dec 2026 15:14:47 +0000</lastBuildDate>
+    <atom:link href="https://prashantnagare.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>Cutting Critical Vulnerability Backlogs from 38% to Under 8%: A Risk-Based Playbook</title>
+      <link>https://prashantnagare.com/post.html?slug=reducing-critical-vuln-backlog-risk-based-vm</link>
+      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=reducing-critical-vuln-backlog-risk-based-vm</guid>
+      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Vulnerability Management</category>
+      <description>How moving from raw CVSS severity queues to asset-aware, exploit-driven prioritization cleared stale critical debt across ~3,300 enterprise assets.</description>
+    </item>
+    <item>
+      <title>Killing Email-Driven Rescans: Automating Qualys VMDR Validation with Python APIs</title>
+      <link>https://prashantnagare.com/post.html?slug=automating-qualys-vmdr-rescan-workflows</link>
+      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=automating-qualys-vmdr-rescan-workflows</guid>
+      <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
+      <category>Security Automation</category>
+      <description>Replacing noisy email threads with a centralized approval, API scan-triggering, status tracking, and automated report retrieval workflow.</description>
+    </item>
+    <item>
+      <title>Quarterly PCI ASV External Assessments: Common Pitfalls, False Positives &amp; Clean Passes</title>
+      <link>https://prashantnagare.com/post.html?slug=pci-asv-external-scanning-field-notes</link>
+      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=pci-asv-external-scanning-field-notes</guid>
+      <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Compliance &amp; AppSec</category>
+      <description>Practical field notes from running quarterly PCI ASV external scans—scoping discipline, TLS misconfigurations, and building bulletproof false-positive evidence.</description>
+    </item>
+    <item>
+      <title>Writeup Template: Vulnerability Research &amp; Bug Bounty Disclosure Format</title>
+      <link>https://prashantnagare.com/post.html?slug=ctf-bug-bounty-methodology-template</link>
+      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=ctf-bug-bounty-methodology-template</guid>
+      <pubDate>Wed, 05 Aug 2026 00:00:00 +0000</pubDate>
+      <category>Writeup Template</category>
+      <description>A clean, reusable Markdown structure for publishing future CTF walkthroughs, AppSec labs, and responsibly disclosed bug bounty writeups.</description>
+    </item>
+  </channel>
+</rss>

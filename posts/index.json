@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "reducing-critical-vuln-backlog-risk-based-vm",
+    "title": "Cutting Critical Vulnerability Backlogs from 38% to Under 8%: A Risk-Based Playbook",
+    "date": "2026-11-18",
+    "category": "Vulnerability Management",
+    "tags": [
+      "VMDR",
+      "CVSS",
+      "EPSS",
+      "CISA KEV",
+      "SLA Governance"
+    ],
+    "severity": "HIGH",
+    "summary": "How moving from raw CVSS severity queues to asset-aware, exploit-driven prioritization cleared stale critical debt across ~3,300 enterprise assets.",
+    "featured": true,
+    "readingTime": 3,
+    "file": "posts/reducing-critical-vuln-backlog-risk-based-vm.md"
+  },
+  {
+    "slug": "automating-qualys-vmdr-rescan-workflows",
+    "title": "Killing Email-Driven Rescans: Automating Qualys VMDR Validation with Python APIs",
+    "date": "2026-10-29",
+    "category": "Security Automation",
+    "tags": [
+      "Qualys API",
+      "Python",
+      "Automation",
+      "VMDR",
+      "Validation"
+    ],
+    "severity": "MEDIUM",
+    "summary": "Replacing noisy email threads with a centralized approval, API scan-triggering, status tracking, and automated report retrieval workflow.",
+    "featured": true,
+    "readingTime": 3,
+    "file": "posts/automating-qualys-vmdr-rescan-workflows.md"
+  },
+  {
+    "slug": "pci-asv-external-scanning-field-notes",
+    "title": "Quarterly PCI ASV External Assessments: Common Pitfalls, False Positives & Clean Passes",
+    "date": "2026-09-14",
+    "category": "Compliance & AppSec",
+    "tags": [
+      "PCI DSS",
+      "ASV",
+      "Tenable Nessus",
+      "TLS",
+      "Compliance"
+    ],
+    "severity": "MEDIUM",
+    "summary": "Practical field notes from running quarterly PCI ASV external scans—scoping discipline, TLS misconfigurations, and building bulletproof false-positive evidence.",
+    "featured": true,
+    "readingTime": 3,
+    "file": "posts/pci-asv-external-scanning-field-notes.md"
+  },
+  {
+    "slug": "ctf-bug-bounty-methodology-template",
+    "title": "Writeup Template: Vulnerability Research & Bug Bounty Disclosure Format",
+    "date": "2026-08-05",
+    "category": "Writeup Template",
+    "tags": [
+      "Bug Bounty",
+      "Pentesting",
+      "AppSec",
+      "Template",
+      "Methodology"
+    ],
+    "severity": "INFO",
+    "summary": "A clean, reusable Markdown structure for publishing future CTF walkthroughs, AppSec labs, and responsibly disclosed bug bounty writeups.",
+    "featured": true,
+    "readingTime": 2,
+    "file": "posts/ctf-bug-bounty-methodology-template.md"
+  }
+]

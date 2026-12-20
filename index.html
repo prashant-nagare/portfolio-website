@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Prashant Nagare — Vulnerability Management Engineer &amp; Ethical Hacker</title>
+  <meta name="description" content="Cybersecurity portfolio and technical writeups by Prashant Nagare (CEH, CAP, AZ-500). Enterprise Vulnerability Management, Qualys VMDR automation, Tenable Nessus, and AppSec engineering." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Prashant Nagare — Cybersecurity Portfolio &amp; Writeups" />
+  <meta property="og:description" content="Enterprise Vulnerability Management Engineer &amp; Ethical Hacker (CEH, CAP, AZ-500) based in Pune, India." />
+  <meta property="og:image" content="https://prashantnagare.com/og-card.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@iprashantnagare" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="alternate" type="application/rss+xml" title="Prashant Nagare — Security Writeups" href="feed.xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#hero" aria-label="Prashant Nagare Home">
+        <span class="brand-mark" aria-hidden="true">&gt;_</span>
+        <span><span class="brand-prefix">pn://</span><span class="brand-name">prashant</span></span>
+      </a>
+
+      <nav aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certs</a></li>
+          <li><a href="blog.html">Writeups</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cmd-trigger" id="cmd-trigger" aria-label="Open command palette">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <span class="cmd-trigger-label">Search</span>
+          <span class="kbd">⌘K</span>
+        </button>
+
+        <button type="button" class="icon-btn" id="theme-toggle" aria-label="Switch to light mode" aria-pressed="false">
+          <svg class="theme-icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+          <svg class="theme-icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#certifications">Certifications &amp; Education</a></li>
+      <li><a href="blog.html">Writeups</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="status-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>ONLINE // PUNE, IN</span>
+          </div>
+
+          <h1 class="hero-title">Prashant Nagare</h1>
+          <p class="hero-role">Enterprise Vulnerability Management Engineer &amp; Ethical Hacker</p>
+          <p class="hero-summary">
+            Cybersecurity professional with <strong>5+ years</strong> specializing in enterprise vulnerability assessment,
+            risk-based prioritization, remediation tracking, and API-driven security automation using
+            <strong>Qualys VMDR</strong>, <strong>Cloud Agents</strong>, and <strong>Tenable Nessus</strong>.
+          </p>
+          <blockquote class="hero-motto">
+            "If a workflow gets emailed twice, it deserves an API."
+          </blockquote>
+
+          <div class="hero-cta-row">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="blog.html">Read Writeups</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <div class="hero-socials">
+            <a class="social-link" href="https://github.com/prashant-nagare" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.04c-3.34.73-4.04-1.61-4.04-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.09-.74.08-.73.08-.73 1.2.09 1.84 1.24 1.84 1.24 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.66-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.18 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.28-1.55 3.29-1.23 3.29-1.23.66 1.66.24 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.63-5.48 5.92.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58A12 12 0 0 0 12 .5Z"/></svg>
+              GitHub
+            </a>
+            <a class="social-link" href="https://www.linkedin.com/in/prashant-nagare/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              LinkedIn
+            </a>
+            <a class="social-link" href="https://medium.com/@reaperg0d" target="_blank" rel="noopener noreferrer">
+              Medium
+            </a>
+            <a class="social-link" href="https://x.com/iprashantnagare" target="_blank" rel="noopener noreferrer">
+              X / Twitter
+            </a>
+          </div>
+        </div>
+
+        <!-- Interactive Security Terminal -->
+        <div class="terminal-card" aria-label="Interactive security profile terminal">
+          <div class="terminal-header">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="terminal-dot red"></span>
+              <span class="terminal-dot amber"></span>
+              <span class="terminal-dot green"></span>
+            </div>
+            <span class="terminal-title">reaperg0d@sec-ops: ~</span>
+            <span class="terminal-title">zsh</span>
+          </div>
+          <div class="terminal-body" id="terminal-body" aria-live="polite"></div>
+          <form class="terminal-input-row" id="terminal-form" autocomplete="off">
+            <label class="sr-only" for="terminal-input">Terminal command input</label>
+            <span class="term-prompt" aria-hidden="true">$</span>
+            <input
+              id="terminal-input"
+              class="terminal-input"
+              type="text"
+              placeholder="type 'help', 'certs', 'impact', 'projects'..."
+              spellcheck="false"
+            />
+          </form>
+          <div class="terminal-chips" aria-label="Quick terminal commands">
+            <button type="button" class="term-chip" data-term-cmd="whoami">whoami</button>
+            <button type="button" class="term-chip" data-term-cmd="impact">impact</button>
+            <button type="button" class="term-chip" data-term-cmd="certs">certs</button>
+            <button type="button" class="term-chip" data-term-cmd="projects">projects</button>
+            <button type="button" class="term-chip" data-term-cmd="skills">skills</button>
+            <button type="button" class="term-chip" data-term-cmd="clear">clear</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact Telemetry Strip -->
+    <section class="telemetry-section" aria-label="Key security impact metrics">
+      <div class="container telemetry-grid reveal">
+        <div class="stat-card">
+          <div class="stat-label">Fleet Managed</div>
+          <div class="stat-value">~3,300 <span class="accent">Assets</span></div>
+          <div class="stat-detail">Qualys VMDR, Cloud Agents &amp; Nessus</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Critical Backlog</div>
+          <div class="stat-value">38% <span class="accent">&rarr; &lt;8%</span></div>
+          <div class="stat-detail">Via risk-based remediation strategies</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Experience</div>
+          <div class="stat-value">5+ <span class="accent">Years</span></div>
+          <div class="stat-detail">Enterprise VM &amp; Cybersecurity Ops</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Client-Recognized</div>
+          <div class="stat-value">6 <span class="accent">Automations</span></div>
+          <div class="stat-detail">Streamlined VM workflows &amp; reporting</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Philosophy -->
+    <section class="section section-alt" id="about">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Profile</span>
+            <h2 class="section-title">About &amp; Security Philosophy</h2>
+            <p class="section-subtitle">Think like an attacker; automate defense like an engineer.</p>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="surface-card about-prose">
+            <p>
+              I am a <strong>Vulnerability Management professional</strong> and <strong>Certified Ethical Hacker (CEH)</strong>
+              currently working as a Systems Engineer at <strong>Tata Consultancy Services</strong> in Pune, India.
+              Over the past five years, I have focused on turning raw scanner noise into clear, owned, and measurable risk reduction.
+            </p>
+            <p>
+              Day to day, I oversee enterprise vulnerability assessment, CVE analysis, risk-based prioritization,
+              remediation tracking, and validation across roughly <strong>3,300 infrastructure assets</strong> using
+              <strong>Qualys VMDR</strong>, <strong>Cloud Agents</strong>, <strong>Qualys APIs</strong>, and <strong>Tenable Nessus</strong>.
+            </p>
+            <p>
+              Outside of core operations, I love replacing brittle manual handoffs with clean self-service tools—building
+              platforms like <strong>VM-Flow</strong> and the <strong>Centralized Vulnerability Rescan &amp; Validation Portal</strong>—and
+              exploring AppSec, Bug Bounty hunting, Android widgets, and indie tooling.
+            </p>
+          </div>
+
+          <div class="principle-list">
+            <div class="principle-item">
+              <div class="principle-head"><span class="principle-idx">01</span> Offensive-to-Defensive Lens</div>
+              <p>Pairing CEH &amp; CAP mindset with CVSS, EPSS, and CISA KEV context so teams patch real exploit paths first.</p>
+            </div>
+            <div class="principle-item">
+              <div class="principle-head"><span class="principle-idx">02</span> Automate the Toil</div>
+              <p>Replacing repetitive email queues and spreadsheet stitching with Python APIs, portals, and repeatable pipelines.</p>
+            </div>
+            <div class="principle-item">
+              <div class="principle-head"><span class="principle-idx">03</span> Close the Validation Loop</div>
+              <p>Every finding deserves fast owner visibility, clean SLA tracking, and accurate post-patch verification.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="recognition-banner">
+          <div class="recognition-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="8" r="6"></circle>
+              <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+            </svg>
+          </div>
+          <div>
+            <h3>Client Recognition</h3>
+            <p>Recognized by the enterprise client for implementing <strong>six automation initiatives</strong> that improved vulnerability management workflows and reporting efficiency.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Timeline -->
+    <section class="section section-alt" id="experience">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Career Log</span>
+            <h2 class="section-title">Work Experience</h2>
+            <p class="section-subtitle">Enterprise Vulnerability Management operations, compliance assessments, and platform automation.</p>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role">Systems Engineer</h3>
+                <p class="timeline-company">Tata Consultancy Services (TCS)</p>
+              </div>
+              <span class="pill pill-emerald">May 2025 – Present</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Manage enterprise Vulnerability Management activities across approximately <strong>3,300 assets</strong> using Qualys VMDR, Qualys Cloud Agents, and Tenable Nessus.</li>
+              <li>Perform vulnerability assessment, CVE analysis, risk-based prioritization, validation, and remediation tracking throughout the VM lifecycle.</li>
+              <li>Implemented risk-based remediation strategies, reducing the critical vulnerability backlog from approximately <strong>38% to below 8%</strong>.</li>
+              <li>Improved scanning efficiency by supporting deployment of additional <strong>Qualys Virtual Scanner Appliances</strong> and optimizing scan operations.</li>
+              <li>Collaborate with server owners and infrastructure teams to drive remediation and consolidate multi-source exposure reporting.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="pill">Qualys VMDR</span>
+              <span class="pill">Cloud Agents</span>
+              <span class="pill">Qualys APIs</span>
+              <span class="pill">Tenable Nessus</span>
+              <span class="pill">Risk Prioritization</span>
+              <span class="pill">SLA Governance</span>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-role">Programmer Analyst</h3>
+                <p class="timeline-company">Cognizant Technology Solutions</p>
+              </div>
+              <span class="pill pill-cyan">Jul 2021 – May 2025</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Supported enterprise Vulnerability Management operations through vulnerability assessments, scan analysis, and remediation coordination across infrastructure environments.</li>
+              <li>Conducted vulnerability scanning and asset exposure identification using <strong>Tenable Nessus</strong>.</li>
+              <li>Executed quarterly <strong>PCI ASV external vulnerability assessments</strong> to support PCI DSS compliance requirements.</li>
+              <li>Prepared consolidated vulnerability assessment reports, tracked remediation progress, and supported post-patch validation with asset owners.</li>
+              <li>Built core expertise in CVE analysis, remediation lifecycles, and enterprise security risk reduction.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="pill">Tenable Nessus</span>
+              <span class="pill">PCI DSS / ASV</span>
+              <span class="pill">CVE Analysis</span>
+              <span class="pill">Validation</span>
+              <span class="pill">Security Reporting</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects -->
+    <section class="section section-alt" id="projects">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Builds &amp; Platforms</span>
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Enterprise security platforms, workflow automation, and open-source tools.</p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn" data-project-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-project-filter="security" aria-pressed="false">Cybersecurity &amp; VM</button>
+            <button type="button" class="filter-btn" data-project-filter="engineering" aria-pressed="false">Engineering &amp; Tools</button>
+          </div>
+        </div>
+
+        <div class="projects-flagship">
+          <article class="project-card is-flagship" data-project-category="security">
+            <div class="project-meta-row">
+              <span class="pill pill-emerald">Flagship · Idea Owner &amp; Lead</span>
+              <span class="pill pill-cyan">Live Showcase</span>
+            </div>
+            <h3 class="project-title">VM-Flow — Enterprise Vulnerability Management Solution</h3>
+            <p class="project-desc">
+              Centralized Vulnerability Management platform streamlining vulnerability data ingestion, lifecycle tracking, SLA monitoring, exception governance, and executive reporting.
+            </p>
+            <ul class="project-bullets">
+              <li>Integrates with <strong>Qualys, Tenable Nessus, Splunk, and ServiceNow</strong> to unify security telemetry.</li>
+              <li>Tracks remediation status, vulnerability ageing, SLA compliance, and exception workflows.</li>
+              <li>Automates owner communications and executive security posture dashboards.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="pill">FastAPI</span>
+              <span class="pill">React</span>
+              <span class="pill">Qualys / Nessus</span>
+              <span class="pill">Splunk</span>
+              <span class="pill">ServiceNow</span>
+            </div>
+            <div class="project-footer">
+              <span class="mono" style="font-size: 0.78rem; color: var(--text-muted);">Enterprise VM Platform</span>
+              <a class="project-link" href="https://vm-flow.netlify.app/" target="_blank" rel="noopener noreferrer">Open Live Demo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card is-flagship" data-project-category="security">
+            <div class="project-meta-row">
+              <span class="pill pill-emerald">Flagship · Idea Owner &amp; Lead</span>
+              <span class="pill pill-amber">Enterprise Initiative</span>
+            </div>
+            <h3 class="project-title">Centralized Vulnerability Rescan &amp; Validation Portal</h3>
+            <p class="project-desc">
+              Self-service web portal built to replace manual, email-based vulnerability rescan requests with structured approval, automated API execution, and live validation tracking.
+            </p>
+            <ul class="project-bullets">
+              <li>Integrated <strong>Qualys APIs</strong> to approve requests, trigger targeted scans, and retrieve reports.</li>
+              <li>Replaced email back-and-forth with end-to-end status tracking and audit visibility.</li>
+              <li>Reduced manual effort and accelerated rescan turnaround and remediation validation.</li>
+            </ul>
+            <div class="tag-row">
+              <span class="pill">Qualys VMDR APIs</span>
+              <span class="pill">Workflow Automation</span>
+              <span class="pill">Self-Service Portal</span>
+              <span class="pill">Python</span>
+            </div>
+            <div class="project-footer">
+              <span class="mono" style="font-size: 0.78rem; color: var(--text-muted);">Internal Enterprise Deployment</span>
+              <a class="project-link" href="post.html?slug=automating-qualys-vmdr-rescan-workflows">Read Architecture Note &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="projects-secondary">
+          <article class="project-card" data-project-category="engineering">
+            <div class="project-meta-row">
+              <span class="pill pill-cyan">Open Source</span>
+              <span class="pill">Rust · WASM</span>
+            </div>
+            <h3 class="project-title">PulseTrack</h3>
+            <p class="project-desc">
+              Private multi-device health, weight, and calorie deficit tracker built with Rust, WebAssembly, and Netlify Blobs storage.
+            </p>
+            <div class="project-footer">
+              <span class="mono" style="font-size: 0.78rem; color: var(--text-muted);">Rust + WASM + Netlify</span>
+              <a class="project-link" href="https://github.com/prashant-nagare/PulseTrack" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-category="engineering">
+            <div class="project-meta-row">
+              <span class="pill pill-cyan">Open Source</span>
+              <span class="pill">Android Java</span>
+            </div>
+            <h3 class="project-title">Expressive Widgets</h3>
+            <p class="project-desc">
+              24 Material 3 Expressive Android home-screen widgets featuring Material You dynamic color, organic shapes, and interactive tools with zero bloat.
+            </p>
+            <div class="project-footer">
+              <span class="mono" style="font-size: 0.78rem; color: var(--text-muted);">Pure Java · Lightweight APK</span>
+              <a class="project-link" href="https://github.com/prashant-nagare/expressive-widgets" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-category="engineering">
+            <div class="project-meta-row">
+              <span class="pill pill-cyan">Open Source</span>
+              <span class="pill">Python · React</span>
+            </div>
+            <h3 class="project-title">JobScout Pro</h3>
+            <p class="project-desc">
+              Multi-portal job scraping engine with fuzzy deduplication, on-demand JD parsing, resume matching, and a full Kanban application pipeline.
+            </p>
+            <div class="project-footer">
+              <span class="mono" style="font-size: 0.78rem; color: var(--text-muted);">job-aggregator</span>
+              <a class="project-link" href="https://github.com/prashant-nagare/job-aggregator" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-project-category="engineering">
+            <div class="project-meta-row">
+              <span class="pill pill-cyan">Open Source</span>
+              <span class="pill">QML · KDE 6</span>
+            </div>
+            <h3 class="project-title">Plasma AI Quota Widget</h3>
+            <p class="project-desc">
+              macOS Tahoe-inspired Liquid Glass KDE Plasma 6 panel widget for monitoring AI agent quota usage directly from the desktop panel.
+            </p>
+            <div class="project-footer">
+              <span class="mono" style="font-size: 0.78rem; color: var(--text-muted);">Desktop Utility</span>
+              <a class="project-link" href="https://github.com/prashant-nagare/plasma-ai-quota-widget" target="_blank" rel="noopener noreferrer">GitHub Repo &rarr;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="labs-callout">
+          <strong>After-Hours Labs:</strong> Exploring <strong>SecurityWiki</strong> (local-first Next.js + Gemini AI cybersecurity study vault &amp; findings lab) and <strong>DeadPixel Studios</strong> (portrait Android arcade games built in Godot / GDScript).
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills & Security Arsenal -->
+    <section class="section section-alt" id="skills">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Capabilities</span>
+            <h2 class="section-title">Skills &amp; Security Arsenal</h2>
+            <p class="section-subtitle">Tools and disciplines used daily across enterprise defense, offensive research, and automation.</p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/></svg>
+              </div>
+              <div>
+                <h3>Vulnerability Management &amp; Governance</h3>
+                <p>defensive.core</p>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="pill">Qualys VMDR</span>
+              <span class="pill">Cloud Agents</span>
+              <span class="pill">Virtual Scanners</span>
+              <span class="pill">Tenable Nessus</span>
+              <span class="pill">PCI DSS / ASV</span>
+              <span class="pill">CVSS · EPSS · CISA KEV</span>
+              <span class="pill">SLA &amp; Exception Mgmt</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m14.31 8 5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16 3.95 6.06M14.31 16H2.83M16.62 12l-5.74 9.94"/></svg>
+              </div>
+              <div>
+                <h3>Offensive Security &amp; AppSec</h3>
+                <p>attacker.mindset</p>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="pill">Ethical Hacking</span>
+              <span class="pill">Penetration Testing</span>
+              <span class="pill">Bug Bounty</span>
+              <span class="pill">SAST &amp; DAST</span>
+              <span class="pill">CVE Analysis</span>
+              <span class="pill">Kali Linux</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </div>
+              <div>
+                <h3>Enterprise Ops &amp; Telemetry</h3>
+                <p>infra.visibility</p>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="pill">ServiceNow CMDB</span>
+              <span class="pill">Splunk</span>
+              <span class="pill">Windows Server</span>
+              <span class="pill">Linux (Kali &amp; Distros)</span>
+              <span class="pill">Executive Reporting</span>
+              <span class="pill">Remediation Validation</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-head">
+              <div class="skill-icon cyan" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <h3>Engineering &amp; Automation</h3>
+                <p>build.ship</p>
+              </div>
+            </div>
+            <div class="tag-row">
+              <span class="pill">Python</span>
+              <span class="pill">Qualys APIs</span>
+              <span class="pill">FastAPI &amp; React</span>
+              <span class="pill">Bash &amp; PowerShell</span>
+              <span class="pill">PostgreSQL &amp; SQLite</span>
+              <span class="pill">Google Antigravity / Claude Code</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Education -->
+    <section class="section section-alt" id="certifications">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Credentials</span>
+            <h2 class="section-title">Certifications &amp; Education</h2>
+            <p class="section-subtitle">Industry-recognized security credentials and computer science foundation.</p>
+          </div>
+        </div>
+
+        <div class="certs-grid">
+          <div class="cert-card">
+            <span class="cert-code">CEH</span>
+            <h3>Certified Ethical Hacker</h3>
+            <p class="cert-issuer">EC-Council</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-code">CAP</span>
+            <h3>Certified AppSec Practitioner</h3>
+            <p class="cert-issuer">TheSecOpsGroup</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-code">AZ-500</span>
+            <h3>Azure Security Engineer Associate</h3>
+            <p class="cert-issuer">Microsoft</p>
+          </div>
+          <div class="cert-card">
+            <span class="cert-code">FOUNDATIONS</span>
+            <h3>Introduction to Cyber Security</h3>
+            <p class="cert-issuer">Infosys Springboard</p>
+          </div>
+        </div>
+
+        <div class="edu-grid">
+          <div class="edu-card">
+            <div>
+              <h3>MCA — Masters in Computer Applications</h3>
+              <p>PIRENS IBMA, Loni</p>
+            </div>
+            <span class="pill pill-emerald">2023</span>
+          </div>
+          <div class="edu-card">
+            <div>
+              <h3>B.Sc. — Computer Science</h3>
+              <p>Padmashri Vikhe Patil College of Arts, Science &amp; Commerce, Pravaranagar</p>
+            </div>
+            <span class="pill pill-cyan">2021</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest Writeups Preview -->
+    <section class="section section-alt" id="writeups">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Security Blog</span>
+            <h2 class="section-title">Latest Writeups &amp; Field Notes</h2>
+            <p class="section-subtitle">Playbooks on Vulnerability Management, Qualys API automation, PCI ASV scans, and AppSec research.</p>
+          </div>
+          <a class="btn btn-secondary" href="blog.html">View All Writeups &rarr;</a>
+        </div>
+
+        <div class="posts-grid" id="latest-writeups">
+          <div class="empty-state" style="grid-column: 1 / -1;">
+            <h3>Loading writeups…</h3>
+            <p>Fetching latest articles from <code>posts/index.json</code>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section section-alt" id="contact">
+      <div class="container reveal">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Get In Touch</span>
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">Open to discussions on Vulnerability Management, security automation, AppSec collaborations, and engineering opportunities.</p>
+          </div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="surface-card">
+            <h3 style="margin: 0 0 8px; font-family: var(--font-display); font-size: 1.2rem;">Direct Channels</h3>
+            <p style="margin: 0; color: var(--text-secondary); font-size: 0.94rem;">
+              Prefer email or a quick DM? Reach out directly or use the encrypted-transport contact form.
+            </p>
+
+            <div class="contact-info-list">
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">Email</div>
+                  <a class="contact-row-value" href="mailto:prashantknagare@gmail.com">prashantknagare@gmail.com</a>
+                </div>
+                <button type="button" class="btn btn-ghost btn-sm" data-copy="prashantknagare@gmail.com" data-copy-msg="Email address copied">Copy</button>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">Location</div>
+                  <div class="contact-row-value">Pune, India</div>
+                </div>
+                <span class="pill pill-emerald">IST (UTC+5:30)</span>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">GitHub</div>
+                  <a class="contact-row-value" href="https://github.com/prashant-nagare" target="_blank" rel="noopener noreferrer">github.com/prashant-nagare</a>
+                </div>
+                <a class="btn btn-ghost btn-sm" href="https://github.com/prashant-nagare" target="_blank" rel="noopener noreferrer">Open</a>
+              </div>
+              <div class="contact-row">
+                <div>
+                  <div class="contact-row-label">LinkedIn</div>
+                  <a class="contact-row-value" href="https://www.linkedin.com/in/prashant-nagare/" target="_blank" rel="noopener noreferrer">linkedin.com/in/prashant-nagare</a>
+                </div>
+                <a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/prashant-nagare/" target="_blank" rel="noopener noreferrer">Open</a>
+              </div>
+            </div>
+          </div>
+
+          <div class="surface-card">
+            <form class="contact-form" id="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+              <input type="hidden" name="form-name" value="contact" />
+              <input type="hidden" name="subject" value="New message from Portfolio Website" />
+              <p class="sr-only">
+                <label>Leave this field blank <input name="bot-field" /></label>
+              </p>
+
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="contact-name">Name</label>
+                  <input id="contact-name" name="name" type="text" placeholder="Your name" required autocomplete="name" />
+                </div>
+                <div class="field">
+                  <label for="contact-email">Email</label>
+                  <input id="contact-email" name="email" type="email" placeholder="you@company.com" required autocomplete="email" />
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="contact-topic">Topic</label>
+                <select id="contact-topic" name="topic">
+                  <option value="Security / Vulnerability Management">Security / Vulnerability Management</option>
+                  <option value="Automation &amp; Tooling Collaboration">Automation &amp; Tooling Collaboration</option>
+                  <option value="Career Opportunity">Career Opportunity</option>
+                  <option value="Writeup Feedback / General">Writeup Feedback / General</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" placeholder="Tell me what you're working on..." required></textarea>
+              </div>
+
+              <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+
+              <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p style="margin: 0;">&copy; <span data-year>2026</span> Prashant Nagare · Built with zero bloat &amp; hosted on Netlify.</p>
+      <div class="footer-links">
+        <a href="blog.html">Writeups</a>
+        <a href="feed.xml">RSS Feed</a>
+        <a href="https://github.com/prashant-nagare" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/prashant-nagare/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://medium.com/@reaperg0d" target="_blank" rel="noopener noreferrer">Medium</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Command Palette Dialog -->
+  <dialog class="cmd-dialog" id="cmd-palette" aria-label="Command palette">
+    <div class="cmd-header">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="11" cy="11" r="8"></circle>
+        <path d="m21 21-4.3-4.3"></path>
+      </svg>
+      <label class="sr-only" for="cmd-input">Search sections, writeups, and quick actions</label>
+      <input id="cmd-input" class="cmd-input" type="text" placeholder="Jump to section, writeup, or action…" autocomplete="off" />
+      <span class="kbd">ESC</span>
+    </div>
+    <div class="cmd-list" id="cmd-list" role="listbox" aria-label="Command results"></div>
+    <div class="cmd-footer">
+      <span>↑↓ navigate · ↵ select</span>
+      <span>pn://palette</span>
+    </div>
+  </dialog>
+
+  <script type="module" src="js/shared.js"></script>
+  <script type="module" src="js/terminal.js"></script>
+  <script type="module" src="js/portfolio.js"></script>
+</body>
+</html>
