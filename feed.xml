@@ -2,39 +2,39 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Prashant Nagare — Security Writeups</title>
-    <link>https://prashantnagare.com/blog.html</link>
+    <link>https://prashant-nagare.netlify.app/blog.html</link>
     <description>Penetration Testing, Bug Bounty Hunting, AppSec, Vulnerability Management, and Security Automation notes by Prashant Nagare.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 15:39:57 +0000</lastBuildDate>
-    <atom:link href="https://prashantnagare.com/feed.xml" rel="self" type="application/rss+xml"/>
+    <lastBuildDate>Sat, 26 Dec 2026 14:21:41 +0000</lastBuildDate>
+    <atom:link href="https://prashant-nagare.netlify.app/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>Risk-Based Vulnerability Prioritization: Moving Beyond Raw CVSS Scores</title>
-      <link>https://prashantnagare.com/post.html?slug=reducing-critical-vuln-backlog-risk-based-vm</link>
-      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=reducing-critical-vuln-backlog-risk-based-vm</guid>
+      <link>https://prashant-nagare.netlify.app/post.html?slug=reducing-critical-vuln-backlog-risk-based-vm</link>
+      <guid isPermaLink="true">https://prashant-nagare.netlify.app/post.html?slug=reducing-critical-vuln-backlog-risk-based-vm</guid>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
       <category>Vulnerability Management</category>
       <description>How moving from raw CVSS severity queues to asset-aware, exploit-driven prioritization accelerates enterprise remediation and reduces critical backlog debt.</description>
     </item>
     <item>
       <title>Eliminating Manual Rescans: Automating Qualys VMDR Validation with Python APIs</title>
-      <link>https://prashantnagare.com/post.html?slug=automating-qualys-vmdr-rescan-workflows</link>
-      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=automating-qualys-vmdr-rescan-workflows</guid>
+      <link>https://prashant-nagare.netlify.app/post.html?slug=automating-qualys-vmdr-rescan-workflows</link>
+      <guid isPermaLink="true">https://prashant-nagare.netlify.app/post.html?slug=automating-qualys-vmdr-rescan-workflows</guid>
       <pubDate>Thu, 29 Oct 2026 00:00:00 +0000</pubDate>
       <category>Security Automation</category>
       <description>Replacing noisy email threads with a centralized approval, API scan-triggering, status tracking, and automated report retrieval workflow.</description>
     </item>
     <item>
       <title>Hunting BOLA &amp; Broken Access Control in Modern Web APIs: A Practical Methodology</title>
-      <link>https://prashantnagare.com/post.html?slug=api-bola-idor-bug-bounty-methodology</link>
-      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=api-bola-idor-bug-bounty-methodology</guid>
+      <link>https://prashant-nagare.netlify.app/post.html?slug=api-bola-idor-bug-bounty-methodology</link>
+      <guid isPermaLink="true">https://prashant-nagare.netlify.app/post.html?slug=api-bola-idor-bug-bounty-methodology</guid>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
       <category>Penetration Testing</category>
       <description>A repeatable manual testing workflow for identifying Broken Object Level Authorization (IDOR/BOLA) across REST and GraphQL APIs during penetration tests and bug bounty assessments.</description>
     </item>
     <item>
       <title>Quarterly PCI ASV External Assessments: Common Pitfalls, False Positives &amp; Clean Passes</title>
-      <link>https://prashantnagare.com/post.html?slug=pci-asv-external-scanning-field-notes</link>
-      <guid isPermaLink="true">https://prashantnagare.com/post.html?slug=pci-asv-external-scanning-field-notes</guid>
+      <link>https://prashant-nagare.netlify.app/post.html?slug=pci-asv-external-scanning-field-notes</link>
+      <guid isPermaLink="true">https://prashant-nagare.netlify.app/post.html?slug=pci-asv-external-scanning-field-notes</guid>
       <pubDate>Mon, 14 Sep 2026 00:00:00 +0000</pubDate>
       <category>Compliance &amp; AppSec</category>
       <description>Practical field notes from running quarterly PCI ASV external scans—scoping discipline, TLS misconfigurations, and building bulletproof false-positive evidence.</description>

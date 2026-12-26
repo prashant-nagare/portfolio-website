@@ -19,7 +19,7 @@ POSTS_DIR = ROOT / "posts"
 INDEX_PATH = POSTS_DIR / "index.json"
 FEED_PATH = ROOT / "feed.xml"
 SITEMAP_PATH = ROOT / "sitemap.xml"
-SITE_URL = "https://prashantnagare.com"
+SITE_URL = "https://prashant-nagare.netlify.app"
 
 
 def parse_frontmatter(text: str) -> tuple[dict, str]:
